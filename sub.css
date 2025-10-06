@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Hero-section */
+.hero {
+  margin-top: 1px;
+  width: 100%;
+  overflow-x: auto;
+  /* allows horizontal scroll */
+  scroll-behavior: smooth;
+  /* smooth scrolling */
+  white-space: nowrap;
+  /* keeps images in one row */
+}
+
+.hero-img {
+  display: flex;
+  /* places images side by side */
+}
+
+.hero-img img {
+  width: 100vw;
+  /* each image takes full screen width */
+  height: 700px;
+  /* fixed height (adjust as needed) */
+  object-fit: cover;
+  /* crops nicely instead of stretching */
+  flex-shrink: 0;
+  /* prevents images from shrinking */
+}
+/* Reset some defaults */
